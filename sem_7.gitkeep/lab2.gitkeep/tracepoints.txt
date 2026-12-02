@@ -1,0 +1,4 @@
+tracepoint:sched:sched_kthread_work_execute_end
+tracepoint:sched:sched_kthread_work_execute_start
+tracepoint:sched:sched_process_exec
+tracepoint:sched:sched_process_fork
