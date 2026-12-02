@@ -1,0 +1,11 @@
+[Unit]
+Description=Run FTP backup every minute
+
+[Timer]
+OnCalendar=*-*-* *:*:00
+AccuracySec=1s
+Persistent=true
+Unit=backup.service
+
+[Install]
+WantedBy=timers.target

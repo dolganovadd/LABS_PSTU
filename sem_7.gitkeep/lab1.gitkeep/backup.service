@@ -1,0 +1,10 @@
+[Unit]
+Description=Backup directory to the first available FTP server
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=dianad
+Environment=HOME=/home/dianad
+ExecStart=/home/dianad/backup-lab/backup.sh /home/dianad/data 192.168.56.0/29
